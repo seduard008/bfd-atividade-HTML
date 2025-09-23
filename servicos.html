@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Libre Assistência Técnica | Serviços</title>
+    <link id="stylesheet" rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header class="header">
+        <nav class="navbar">
+            <div class="logo">
+                <img src="images/logo.png" alt="assistência técnica livre" class="logo-img">
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="servicos.html" class="active">Serviços</a></li>
+                <li><a href="contato.html">Contato</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </nav>
+    </header>
+
+    <section id="servicos" class="servicos">
+        <h2>Nossos Serviços</h2>
+        <div class="servicos-container">
+            <div class="servico-card" onmouseover="destacarCard(this)" onmouseout="removerDestaque(this)">
+                <h3>Manutenção</h3>
+                <p>Manutenção preventiva especializada.</p>
+                <button onclick="mudaCor(this)">Selecionar</button>
+            </div>
+            <div class="servico-card" onmouseover="destacarCard(this)" onmouseout="removerDestaque(this)">
+                <h3>Diagnóstico</h3>
+                <p>Diagnóstico, otimização de aparelhos e sistemas.</p>
+                <button onclick="mudaCor(this);">Selecionar</button>
+            </div>
+            <div class="servico-card" onmouseover="destacarCard(this)" onmouseout="removerDestaque(this)">
+                <h3>Montagem</h3>
+                <p>Montagem de computadores sob medida.</p>
+                <button onclick="mudaCor(this)">Selecionar</button>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <p>&copy; 2025 - PDC - Pedreiros do Código</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

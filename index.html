@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Libre Assistência Técnica</title>
+    <link id="stylesheet" rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <nav class="navbar">
+            <div class="logo">
+                <img src="images/logo.png" alt="assistência técnica livre" class="logo-img">
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#home" class="active">Home</a></li>
+                <li><a href="#sobre">Sobre</a></li>
+                <li><a href="#servicos">Serviços</a></li>
+                <li><a href="#contato">Contato</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1>Seja Bem-vindo ao Nosso Site!</h1>
+            <p></p>
+            <button class="cta-button" onclick="mostrarMensagem()">Entre em contato!</button>
+        </div>
+    </section>
+
+    <!-- Sobre Section -->
+    <section id="sobre" class="sobre">
+        <h2>Sobre Nós</h2>
+        <div class="sobre-grid">
+            <div class="sobre-card">
+                <h3>Missão</h3>
+                <p>Fornecer o serviço ideal para nossos clientes.</p>
+            </div>
+            <div class="sobre-card">
+                <h3>Visão</h3>
+                <p>Ser referência na assistência.</p>
+            </div>
+            <div class="sobre-card">
+                <h3>Valores</h3>
+                <p>Qualidade, inovação e comprometimento.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Serviços Section -->
+    <section id="servicos" class="servicos">
+        <h2>Nossos Serviços</h2>
+        <div class="servicos-container">
+            <div class="servico-card" onmouseover="destacarCard(this)" onmouseout="removerDestaque(this)">
+                <h3>Manutenção</h3>
+                <p>Manutenção preventiva especializada.</p>
+                <button onclick="mudaCor(this)">Selecionar</button>
+            </div>
+            <div class="servico-card" onmouseover="destacarCard(this)" onmouseout="removerDestaque(this)">
+                <h3>Diagnóstico</h3>
+                <p>Diagnóstico, otimização de aparelhos e sistemas.</p>
+                <button onclick="mudaCor(this);">Selecionar</button>
+            </div>
+            <div class="servico-card" onmouseover="destacarCard(this)" onmouseout="removerDestaque(this)">
+                <h3>Montagem</h3>
+                <p>Montagem de computadores sob medida.</p>
+                <button onclick="mudaCor(this)">Selecionar</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contador Section -->
+    <section id="contador" class="contador">
+        <h2>Estatísticas</h2>
+        <div class="contador-grid">
+            <div class="contador-item">
+                <span class="numero" data-target="150">0</span>
+                <p>Ordens cumpridas</p>
+            </div>
+            <div class="contador-item">
+                <span class="numero" data-target="50">0</span>
+                <p>Clientes atendidos</p>
+            </div>
+            <div class="contador-item">
+                <span class="numero" data-target="3">0</span>
+                <p>Anos de experiência</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contato Section -->
+    <section id="contato" class="contato">
+        <h2>Quer deixar algum comentário?</h2>
+        <form class="contato-form" onsubmit="enviarFormulario(event)">
+            <input type="text" placeholder="Nome" required>
+            <input type="email" placeholder="E-mail" required>
+            <textarea placeholder="Sua mensagem!" rows="5" required></textarea>
+            <button type="submit">Enviar Mensagem</button>
+        </form>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p>&copy; 2025 - PDC - Pedreiros do Código</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
